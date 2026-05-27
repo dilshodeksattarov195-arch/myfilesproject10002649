@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsrelete",
+        "uuid": 19003926,
+        "checksum": "rgnbdn"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
